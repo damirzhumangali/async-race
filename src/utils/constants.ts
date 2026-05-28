@@ -1,0 +1,9 @@
+export const GARAGE_PAGE_SIZE = 7;
+export const WINNERS_PAGE_SIZE = 10;
+export const RANDOM_CARS_COUNT = 100;
+export const RANDOM_BATCH_SIZE = 20;
+export const MAX_CAR_NAME_LENGTH = 32;
+export const DEFAULT_CREATE_COLOR = '#2ec4b6';
+export const DEFAULT_EDIT_COLOR = '#ff7b54';
+export const CAR_ICON_WIDTH = 84;
+export const TRACK_SIDE_OFFSET = 148;

@@ -1,0 +1,451 @@
+.app-shell {
+  width: min(1180px, calc(100% - 24px));
+  margin: 0 auto;
+  padding: 24px 0 48px;
+}
+
+.app-header,
+.panel,
+.status-card,
+.empty-state,
+.table-wrap,
+.car-row,
+.app-footer {
+  border: 1px solid var(--line);
+  background: var(--bg-elevated);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(18px);
+}
+
+.app-header {
+  display: grid;
+  gap: 20px;
+  padding: 28px;
+  border-radius: var(--radius-xl);
+}
+
+.app-header__eyebrow,
+.page__eyebrow,
+.panel__eyebrow,
+.empty-state__eyebrow {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: var(--accent);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+
+.app-header h1 {
+  max-width: 12ch;
+  font-size: clamp(2.7rem, 5vw, 5rem);
+  line-height: 0.95;
+  overflow-wrap: anywhere;
+}
+
+.view-switcher {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.view-switcher button,
+.panel__actions button,
+.toolbar button,
+.pagination button,
+.car-row__buttons button,
+.winners-table th button {
+  border: 0;
+  border-radius: 999px;
+  transition:
+    transform 160ms ease,
+    background-color 160ms ease,
+    opacity 160ms ease;
+}
+
+.view-switcher button,
+.panel__actions button,
+.toolbar button,
+.pagination button,
+.car-row__buttons button {
+  padding: 0.82rem 1.2rem;
+  color: var(--text);
+  background: var(--surface);
+}
+
+.view-switcher button.is-active,
+.panel__actions button:first-child,
+.toolbar button:first-child,
+.pagination button:not(:disabled),
+.car-row__buttons button:first-child {
+  background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+  color: #05211d;
+  font-weight: 700;
+}
+
+.view-switcher button:hover:not(:disabled),
+.panel__actions button:hover:not(:disabled),
+.toolbar button:hover:not(:disabled),
+.pagination button:hover:not(:disabled),
+.car-row__buttons button:hover:not(:disabled),
+.winners-table th button:hover {
+  transform: translateY(-1px);
+}
+
+.view-switcher button:disabled,
+.panel__actions button:disabled,
+.toolbar button:disabled,
+.pagination button:disabled,
+.car-row__buttons button:disabled {
+  opacity: 0.45;
+}
+
+.app-main {
+  margin-top: 24px;
+}
+
+.page {
+  display: grid;
+  gap: 20px;
+}
+
+.page__headline {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 16px;
+  padding: 4px 2px;
+}
+
+.page__headline h2 {
+  font-size: clamp(2rem, 4vw, 3.25rem);
+}
+
+.page__headline p:last-child {
+  color: var(--text-muted);
+}
+
+.control-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.panel {
+  padding: 22px;
+  border-radius: var(--radius-lg);
+}
+
+.panel--toolbar {
+  display: grid;
+  gap: 18px;
+}
+
+.panel__header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.panel__header h2 {
+  max-width: 20ch;
+  font-size: clamp(1.3rem, 2vw, 1.8rem);
+}
+
+.field {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.field span {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.field input[type='text'] {
+  width: 100%;
+  padding: 0.92rem 1rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  background: var(--surface-strong);
+  color: var(--text);
+}
+
+.field input[type='text']:focus,
+.field input[type='color']:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.field input[type='color'] {
+  width: 100%;
+  height: 56px;
+  padding: 0.3rem;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  background: var(--surface-strong);
+}
+
+.field__hint {
+  min-height: 1.2rem;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+.field__hint.is-error {
+  color: var(--signal);
+}
+
+.panel__actions,
+.toolbar,
+.pagination,
+.car-row__buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.status-card,
+.empty-state {
+  padding: 20px 22px;
+  border-radius: var(--radius-lg);
+}
+
+.status-card.is-error {
+  border-color: rgba(255, 93, 115, 0.35);
+  color: #ffd6dc;
+  background: rgba(71, 22, 31, 0.72);
+}
+
+.empty-state h3 {
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+}
+
+.empty-state p:last-child {
+  max-width: 46ch;
+  color: var(--text-muted);
+}
+
+.garage-list {
+  display: grid;
+  gap: 16px;
+}
+
+.car-row {
+  display: grid;
+  gap: 16px;
+  padding: 18px;
+  border-radius: var(--radius-lg);
+}
+
+.car-row.is-selected {
+  border-color: rgba(46, 196, 182, 0.45);
+  box-shadow:
+    0 0 0 1px rgba(46, 196, 182, 0.2),
+    var(--shadow);
+}
+
+.car-row__meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.car-row__meta h3 {
+  font-size: 1.55rem;
+}
+
+.car-row__meta p {
+  color: var(--text-muted);
+}
+
+.car-row__track {
+  position: relative;
+  min-height: 120px;
+  overflow: hidden;
+  border-radius: 18px;
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.04), transparent 28%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.03), transparent),
+    var(--bg-muted);
+}
+
+.track__lane {
+  position: absolute;
+  inset: 50% 18px auto 18px;
+  height: 10px;
+  border-radius: 999px;
+  background: repeating-linear-gradient(
+    90deg,
+    rgba(244, 241, 222, 0.95) 0 22px,
+    transparent 22px 40px
+  );
+  transform: translateY(-50%);
+}
+
+.track__car {
+  position: absolute;
+  left: 18px;
+  bottom: 18px;
+  width: 108px;
+  color: rgba(244, 241, 222, 0.9);
+  transition: filter 160ms ease;
+}
+
+.track__car.is-broken {
+  filter: grayscale(1) brightness(0.9);
+}
+
+.track__car.is-finished {
+  filter: drop-shadow(0 0 16px rgba(46, 196, 182, 0.4));
+}
+
+.track__car-icon {
+  width: 100%;
+  height: auto;
+}
+
+.track__finish-flag {
+  position: absolute;
+  right: 24px;
+  bottom: 22px;
+  width: 28px;
+  color: #f4f1de;
+}
+
+.table-wrap {
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+}
+
+.winners-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.winners-table th,
+.winners-table td {
+  padding: 16px 18px;
+  text-align: left;
+}
+
+.winners-table thead {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.winners-table tbody tr + tr td {
+  border-top: 1px solid var(--line);
+}
+
+.winners-table th button {
+  padding: 0;
+  background: transparent;
+  color: inherit;
+}
+
+.winners-table__car {
+  width: 82px;
+  color: rgba(244, 241, 222, 0.92);
+}
+
+.winner-banner {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  z-index: 20;
+  padding: 1rem 1.3rem;
+  border: 1px solid rgba(46, 196, 182, 0.35);
+  border-radius: 999px;
+  background: rgba(5, 18, 17, 0.96);
+  color: var(--text);
+  box-shadow: var(--shadow);
+  transform: translateX(-50%);
+}
+
+.winner-banner strong {
+  color: var(--accent);
+}
+
+.app-footer {
+  margin-top: 20px;
+  padding: 16px 20px;
+  border-radius: var(--radius-lg);
+  color: var(--text-muted);
+}
+
+@media (max-width: 900px) {
+  .control-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .car-row__meta {
+    align-items: start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 640px) {
+  .app-shell {
+    width: min(100% - 16px, 1180px);
+    padding-top: 16px;
+  }
+
+  .app-header,
+  .panel,
+  .status-card,
+  .empty-state,
+  .car-row,
+  .table-wrap,
+  .app-footer {
+    border-radius: 18px;
+  }
+
+  .app-header h1 {
+    max-width: none;
+    font-size: 3.1rem;
+    line-height: 0.98;
+  }
+
+  .page__headline {
+    align-items: start;
+    flex-direction: column;
+  }
+
+  .panel__actions,
+  .toolbar,
+  .pagination,
+  .car-row__buttons {
+    flex-direction: column;
+  }
+
+  .panel__actions button,
+  .toolbar button,
+  .pagination button,
+  .car-row__buttons button {
+    width: 100%;
+  }
+
+  .car-row__track {
+    min-height: 140px;
+  }
+
+  .track__car {
+    width: 90px;
+    bottom: 24px;
+  }
+
+  .track__finish-flag {
+    right: 16px;
+  }
+
+  .winners-table th,
+  .winners-table td {
+    padding: 12px 10px;
+    font-size: 0.92rem;
+  }
+}

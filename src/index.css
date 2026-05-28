@@ -1,0 +1,95 @@
+:root {
+  --bg: #0e1518;
+  --bg-elevated: rgba(23, 31, 35, 0.88);
+  --bg-muted: rgba(10, 15, 18, 0.72);
+  --surface: rgba(29, 41, 47, 0.94);
+  --surface-strong: rgba(18, 25, 29, 0.98);
+  --line: rgba(151, 173, 179, 0.18);
+  --text: #e7efe8;
+  --text-muted: #9eb1ad;
+  --accent: #2ec4b6;
+  --accent-strong: #0ea391;
+  --accent-soft: rgba(46, 196, 182, 0.12);
+  --signal: #ff7b54;
+  --signal-soft: rgba(255, 123, 84, 0.16);
+  --danger: #ff5d73;
+  --shadow: 0 24px 60px rgba(0, 0, 0, 0.3);
+  --radius-xl: 28px;
+  --radius-lg: 20px;
+  --radius-md: 14px;
+  --font-body: 'Avenir Next', 'Trebuchet MS', sans-serif;
+  --font-heading: 'Avenir Next Condensed', 'Arial Narrow', sans-serif;
+  --font-mono: 'SFMono-Regular', Consolas, monospace;
+  font-family: var(--font-body);
+  color: var(--text);
+  background:
+    radial-gradient(
+      circle at top left,
+      rgba(46, 196, 182, 0.14),
+      transparent 24%
+    ),
+    radial-gradient(
+      circle at top right,
+      rgba(255, 123, 84, 0.12),
+      transparent 26%
+    ),
+    linear-gradient(180deg, #162126 0%, #0d1417 46%, #0a1012 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+a {
+  color: inherit;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  letter-spacing: 0.02em;
+}
+
+code {
+  padding: 0.2rem 0.45rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  font-family: var(--font-mono);
+  font-size: 0.92rem;
+}
